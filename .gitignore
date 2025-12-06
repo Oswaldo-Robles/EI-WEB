@@ -1,0 +1,38 @@
+# Directorios de compilación
+/build/
+/target/
+/dist/
+
+# Archivos compilados
+*.class
+*.war
+*.ear
+
+# Logs
+*.log
+
+# Configuración específica de Eclipse (IDE)
+.settings/
+.classpath
+.project
+.metadata/
+
+# Archivos de TomEE/Tomcat
+/servers/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Maven (cuando lo conviertas)
+.mvn/
+mvn.cmd
+mvnw
+mvnw.cmd
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
